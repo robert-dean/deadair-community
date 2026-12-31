@@ -1,0 +1,16 @@
+{
+    "$schema": "../schemas/station.schema.json",
+    "name": "Weso Radio",
+    "url": "https://radio.mwcomputer.org",
+    "description": "WESO Radio is your Christmas variety music station. A rotating lineup of AI DJs presents a mix of Christmas music.",
+    "location": "Milwaukee, WI",
+    "genres": [
+        "Christmas",
+        "Variety"
+    ],
+    "language": "en",
+    "listing": {
+        "submittedBy": "mikewi777",
+        "dateAdded": "2026-12-22"
+    }
+}
